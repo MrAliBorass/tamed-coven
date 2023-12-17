@@ -2,3 +2,4 @@
 
 - 2023-12-15: add initial project scaffold
 - 2023-12-16: improve error handling in deploy script
+- 2023-12-17: add whitelist merkle verification
