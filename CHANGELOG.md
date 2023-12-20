@@ -4,3 +4,4 @@
 - 2023-12-16: improve error handling in deploy script
 - 2023-12-17: add whitelist merkle verification
 - 2023-12-20: add tests for the allowlist
+- 2023-12-20: fix royalty calculation
