@@ -5,3 +5,4 @@
 - 2023-12-17: add whitelist merkle verification
 - 2023-12-20: add tests for the allowlist
 - 2023-12-20: fix royalty calculation
+- 2024-01-05: add frontend skeleton
