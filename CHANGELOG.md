@@ -7,3 +7,4 @@
 - 2023-12-20: fix royalty calculation
 - 2024-01-05: add frontend skeleton
 - 2024-01-05: add frontend skeleton
+- 2024-01-05: configure hardhat network
