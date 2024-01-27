@@ -11,3 +11,4 @@
 - 2024-01-09: improve error handling in deploy script
 - 2024-01-27: document deployment steps
 - 2024-01-27: add events for tracking
+- 2024-01-27: refactor contract for gas efficiency
