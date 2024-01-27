@@ -9,3 +9,4 @@
 - 2024-01-05: add frontend skeleton
 - 2024-01-05: configure hardhat network
 - 2024-01-09: improve error handling in deploy script
+- 2024-01-27: document deployment steps
